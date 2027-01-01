@@ -24,7 +24,8 @@
       }
     },
     "web": {
-      "output": "single"
+      "output": "single",
+      "baseUrl": "/AIi"
     },
     "plugins": [
       "expo-router",
